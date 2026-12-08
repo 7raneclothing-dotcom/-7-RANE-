@@ -1,0 +1,936 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7 RANE — YOUR YEAR. YOUR IDENTITY.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6deb9bf9e21bc864===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1C1B1B',
+        'light-on-primary-container': '#858383',
+        'light-secondary': '#5F5E5E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E5E2E1',
+        'light-on-secondary-container': '#656464',
+        'light-tertiary': '#000000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#1C1B1A',
+        'light-on-tertiary-container': '#868381',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF8F8',
+        'light-on-background': '#1C1B1B',
+        'light-surface': '#FDF8F8',
+        'light-surface-dim': '#DDD9D8',
+        'light-surface-bright': '#FDF8F8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F2',
+        'light-surface-container': '#F1EDEC',
+        'light-surface-container-high': '#EBE7E6',
+        'light-surface-container-highest': '#E5E2E1',
+        'light-on-surface': '#1C1B1B',
+        'light-surface-variant': '#E0E3E3',
+        'light-on-surface-variant': '#444748',
+        'light-outline': '#747878',
+        'light-outline-variant': '#C4C7C7',
+        'light-inverse-surface': '#313030',
+        'light-inverse-on-surface': '#F4F0EF',
+        'light-inverse-primary': '#C8C6C5',
+        'dark-primary': '#C8C6C5',
+        'dark-on-primary': '#313030',
+        'dark-primary-container': '#141414',
+        'dark-on-primary-container': '#807E7E',
+        'dark-secondary': '#C9C6C5',
+        'dark-on-secondary': '#313030',
+        'dark-secondary-container': '#474646',
+        'dark-on-secondary-container': '#B7B4B4',
+        'dark-tertiary': '#CAC6C4',
+        'dark-on-tertiary': '#32302F',
+        'dark-tertiary-container': '#151413',
+        'dark-on-tertiary-container': '#817E7C',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141313',
+        'dark-on-background': '#E5E2E1',
+        'dark-surface': '#141313',
+        'dark-surface-dim': '#141313',
+        'dark-surface-bright': '#3A3939',
+        'dark-surface-container-lowest': '#0E0E0E',
+        'dark-surface-container-low': '#1C1B1B',
+        'dark-surface-container': '#201F1F',
+        'dark-surface-container-high': '#2B2A2A',
+        'dark-surface-container-highest': '#353434',
+        'dark-on-surface': '#E5E2E1',
+        'dark-surface-variant': '#444748',
+        'dark-on-surface-variant': '#C4C7C7',
+        'dark-outline': '#8E9192',
+        'dark-outline-variant': '#444748',
+        'dark-inverse-surface': '#E5E2E1',
+        'dark-inverse-on-surface': '#313030',
+        'dark-inverse-primary': '#5F5E5E',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '-1.0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'media-zoom': '500ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'media-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'media-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Announcement Bar -->
+    <div class="bg-dark-surface text-dark-on-surface border-b border-dark-outline-variant py-2 px-4 sm:px-8">
+      <div class="max-w-[1440px] mx-auto flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="inline-flex items-center gap-1" aria-label="7 RANE Four-Circle Quality Standard">
+            <span class="w-1.5 h-1.5 rounded-full bg-dark-on-surface"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-dark-on-surface"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-dark-on-surface"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-dark-on-surface"></span>
+          </span>
+          <span class="font-label text-label-md uppercase tracking-widest" data-design-text-token="label-md">3YI // SERIES 01 HEAVYWEIGHT COLLECTION NOW LIVE</span>
+        </div>
+        <div class="hidden sm:flex items-center gap-6">
+          <a href="#quality-identity" class="font-label text-label-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="label-md">COD &amp; CARD ACCEPTED</a>
+          <a href="#footer" class="font-label text-label-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="label-md">TRACK ORDER</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Primary Header -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 h-16 sm:h-20 flex items-center justify-between gap-6">
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]">menu</span>
+        </button>
+
+        <!-- Primary Navigation (Left) -->
+        <nav class="hidden lg:flex items-center gap-8" aria-label="Main navigation">
+          <a href="#new-collection" class="font-headline text-label-lg uppercase text-light-on-surface hover:text-light-on-surface-variant transition-colors duration-state-change" data-design-text-token="label-lg">New Arrivals</a>
+          <a href="#new-collection" class="font-headline text-label-lg uppercase text-light-on-surface hover:text-light-on-surface-variant transition-colors duration-state-change" data-design-text-token="label-lg">T-Shirts</a>
+          <a href="#best-sellers" class="font-headline text-label-lg uppercase text-light-on-surface hover:text-light-on-surface-variant transition-colors duration-state-change" data-design-text-token="label-lg">Best Sellers</a>
+          <a href="#brand-story" class="font-headline text-label-lg uppercase text-light-on-surface hover:text-light-on-surface-variant transition-colors duration-state-change" data-design-text-token="label-lg">About</a>
+        </nav>
+
+        <!-- Center Brand Wordmark -->
+        <a href="#" class="flex items-center gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <span class="font-display text-headline-md tracking-tight text-light-on-surface uppercase">7 RANE</span>
+          <span class="hidden sm:inline-flex items-center gap-1" aria-hidden="true">
+            <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+          </span>
+        </a>
+
+        <!-- Utility Actions (Right) -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button id="search-toggle-btn" type="button" aria-label="Search products" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">search</span>
+          </button>
+          <a href="#footer" aria-label="Account" class="hidden sm:inline-flex items-center justify-center w-10 h-10 text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">person</span>
+          </a>
+          <button id="wishlist-btn" type="button" aria-label="Wishlist" class="hidden sm:inline-flex items-center justify-center w-10 h-10 text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change relative">
+            <span class="material-symbols-outlined text-[20px]">favorite</span>
+            <span id="wishlist-count" class="hidden absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-light-primary"></span>
+          </button>
+          <button id="cart-toggle-btn" type="button" aria-label="Open shopping bag" class="inline-flex items-center gap-2 px-3 h-10 text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+            <span id="cart-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-light-primary text-light-on-primary">
+              <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">2</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Expandable Search Bar -->
+      <div id="search-bar-panel" class="hidden border-t border-light-outline-variant bg-light-surface-container-low px-5 sm:px-8 lg:px-12 py-4">
+        <div class="max-w-[1440px] mx-auto flex items-center gap-4">
+          <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">search</span>
+          <input id="search-input" type="search" placeholder="Search heavyweight tees, washed obsidian, 320 GSM..." class="w-full bg-transparent border-0 p-0 font-body text-body-lg text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+          <button id="search-close-btn" type="button" aria-label="Close search" class="text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. Full-Screen Cinematic Hero -->
+      <section class="relative bg-dark-surface text-dark-on-surface overflow-hidden">
+        <div class="relative min-h-[620px] lg:min-h-[760px] flex items-end lg:items-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCSi437AzP5IB_lcxL2WjDVIlHWIxHY5Pw6no9qDhtPlqaa7iYuK957iIqbu8XSg2KUVXEkhUEhuSX3T_3ONrpMsfkixo5OrGLBK_3T48M8YguPdeQwsg942b8diLHVykDPMlsxUk5UKcPO7ayEY-NskvTY2yQVfjMbp0ymBMNggLiSQL2dn_S4QNqDVpPuoBy4as6nm-c9MwIubqT65OCEHtTf5y6WNvEHE7B7jKuBuuU6RNBMHTsO" alt="7 RANE oversized matte black heavyweight t-shirt editorial campaign" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="bc371859c7e43688===../../images/hero_streetwear.jpg">
+          <!-- Subtle directional scrim for guaranteed WCAG text contrast -->
+          <div class="absolute inset-0 bg-gradient-to-r from-dark-surface-container-lowest/95 via-dark-surface-container-lowest/75 to-transparent"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-surface-container-lowest/90 via-dark-surface-container-lowest/40 to-transparent lg:hidden"></div>
+
+          <div class="relative z-10 max-w-[1440px] mx-auto w-full px-5 sm:px-8 lg:px-12 py-16 lg:py-24">
+            <div class="max-w-2xl flex flex-col gap-6">
+              <!-- Brand Stamp & 4-Circle Mark -->
+              <div class="flex items-center gap-4">
+                <span class="font-display text-title-lg tracking-widest uppercase text-dark-on-surface">7 RANE</span>
+                <span class="h-px w-8 bg-dark-outline"></span>
+                <span class="font-label text-label-md uppercase tracking-widest text-dark-on-surface">3YI // DROP 01</span>
+                <span class="inline-flex items-center gap-1.5" aria-label="Four-Circle Quality Identity">
+                  <span class="w-1.5 h-1.5 rounded-full bg-dark-on-surface"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-dark-on-surface"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-dark-on-surface"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-dark-on-surface"></span>
+                </span>
+              </div>
+
+              <!-- Headline -->
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl uppercase text-dark-on-surface text-balance">
+                YOUR YEAR.<br>YOUR IDENTITY.
+              </h1>
+
+              <!-- Subheading -->
+              <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                Built for individuality. Designed for everyday life. Heavyweight 320 GSM combed cotton engineered with an architectural drop-shoulder silhouette.
+              </p>
+
+              <!-- Primary CTA -->
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a href="#new-collection" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-light-surface-container-lowest text-light-on-surface px-10 py-4 rounded-none uppercase tracking-widest transition-colors duration-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-surface-container-lowest">
+                  <span class="font-headline text-label-lg" data-design-text-token="label-lg">SHOP NOW</span>
+                </a>
+                <a href="#brand-story" class="inline-flex items-center justify-center border border-dark-outline text-dark-on-surface px-8 py-4 rounded-none uppercase tracking-widest transition-colors duration-state-change hover:bg-dark-surface-container-high">
+                  <span class="font-headline text-label-lg" data-design-text-token="label-lg">OUR PHILOSOPHY</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. NEW COLLECTION & Interactive Category Filter -->
+      <section id="new-collection" class="py-16 lg:py-24 px-5 sm:px-8 lg:px-12 max-w-[1440px] mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-light-outline-variant pb-6 mb-10">
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-md uppercase text-light-on-surface-variant tracking-widest" data-design-text-token="label-md">01 // SEASONLESS ARCHIVE</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              New Collection
+            </h2>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div class="flex flex-wrap items-center gap-2 sm:gap-4" role="tablist" aria-label="Product categories">
+            <button type="button" data-filter="all" class="filter-tab px-4 py-2 bg-light-primary text-light-on-primary font-headline text-label-lg uppercase transition-colors duration-state-change">All Products</button>
+            <button type="button" data-filter="new" class="filter-tab px-4 py-2 bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container font-headline text-label-lg uppercase transition-colors duration-state-change">New Arrivals</button>
+            <button type="button" data-filter="best" class="filter-tab px-4 py-2 bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container font-headline text-label-lg uppercase transition-colors duration-state-change">Best Sellers</button>
+            <button type="button" data-filter="tees" class="filter-tab px-4 py-2 bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container font-headline text-label-lg uppercase transition-colors duration-state-change">T-Shirts</button>
+          </div>
+        </div>
+
+        <!-- 4-Column Product Grid -->
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 items-stretch">
+
+          <!-- Product 1 -->
+          <article data-category="new tees" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-card group flex flex-col justify-between bg-light-surface">
+            <div>
+              <div class="relative aspect-[3/4] w-full bg-light-surface-container-low overflow-hidden mb-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSxps7jXq9LwVrjYSvfAap4MX_LRZ-mxmgnNtZhCzRxNnsO_mPnxTHklsolIDRDzYe2mXSL20mBwER-VBKuga7EMWhzg7o708ddJBT49rWj-2-jVoxWcj2H9yL9kNRZcHLnY4yAgBbopzGz223Mf4fzhvheitXRStbttILMhEj_vKjsR9Qv98Qhe5NFdj4RQs08xRmDsjo6XSGivjRchkokG-enULnCV7fVKfkTjqYGNNTdkyhEc0Kkw" alt="01 Heavyweight Box Tee in Matte Obsidian" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-[1.03]" data-stitch-original-src="920c6f1ee994204b===../../images/tee_obsidian_box.jpg">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="absolute top-3 left-3 inline-flex items-center px-2.5 py-1 bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface uppercase">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">NEW DROP</span>
+                </span>
+                <button type="button" aria-label="Add 01 Heavyweight Box Tee to wishlist" class="wishlist-toggle absolute top-3 right-3 w-9 h-9 bg-light-surface-container-lowest/90 border border-light-outline-variant inline-flex items-center justify-center text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]">favorite</span>
+                </button>
+              </div>
+
+              <div class="flex items-center justify-between gap-3">
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">01 Heavy Box Tee</h3>
+                <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">$85.00</span>
+              </div>
+              <div class="mt-1 flex items-center justify-between gap-2">
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Matte Obsidian · 320 GSM</p>
+                <span class="inline-flex items-center gap-1" aria-label="4 out of 4 quality circles">
+                  <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+                </span>
+              </div>
+
+              <!-- Swatches & Size Range -->
+              <div class="mt-3 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <span class="w-3.5 h-3.5 rounded-full bg-light-primary ring-1 ring-offset-2 ring-light-primary" title="Matte Obsidian"></span>
+                  <span class="w-3.5 h-3.5 rounded-full bg-light-surface-container-highest border border-light-outline-variant" title="Bone White"></span>
+                  <span class="w-3.5 h-3.5 rounded-full bg-light-secondary border border-light-outline-variant" title="Washed Ash"></span>
+                </div>
+                <span class="font-label text-label-md text-light-on-surface-variant">XS – XXL</span>
+              </div>
+            </div>
+
+            <button type="button" data-name="01 Heavyweight Box Tee" data-price="85" data-color="Matte Obsidian" data-img="../../images/tee_obsidian_box.jpg" class="quick-add-btn mt-4 w-full border border-light-primary bg-light-surface-container-lowest text-light-on-surface py-3 font-headline text-label-lg uppercase tracking-widest hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              Quick Add — L
+            </button>
+          </article>
+
+          <!-- Product 2 -->
+          <article data-category="new best tees" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-card group flex flex-col justify-between bg-light-surface">
+            <div>
+              <div class="relative aspect-[3/4] w-full bg-light-surface-container-low overflow-hidden mb-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAkLi2EEWBvFqHeVgFCd8UexeHsB96gSdI1t0-p7xWexr6l1pcFKwp3O-M5QeB1Zoa9bsKU-XHksmO4D3UmMyFHIMYxbYGuE9RYA_8SKS0EJdcEqsNNEFuljTBjaJA-qmTm8m92tXhBKnTDucxdtVsEeKqXiJxLiNXo57sYwRvc4mi58CsxBWqPNWPxWB0U5ZY5wkaikjh7GWIjNuAdfCNcGoVbC6l6a-9WiE8sANey26S-iUM" alt="3YI Core Drop-Shoulder Tee in Bone White" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-[1.03]" data-stitch-original-src="3a9612965325749f===../../images/tee_bone_core.jpg">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="absolute top-3 left-3 inline-flex items-center px-2.5 py-1 bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface uppercase">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">BEST SELLER</span>
+                </span>
+                <button type="button" aria-label="Add 3YI Core Drop-Shoulder Tee to wishlist" class="wishlist-toggle absolute top-3 right-3 w-9 h-9 bg-light-surface-container-lowest/90 border border-light-outline-variant inline-flex items-center justify-center text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]">favorite</span>
+                </button>
+              </div>
+
+              <div class="flex items-center justify-between gap-3">
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">3YI Core Tee</h3>
+                <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">$78.00</span>
+              </div>
+              <div class="mt-1 flex items-center justify-between gap-2">
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Bone White · 300 GSM</p>
+                <span class="inline-flex items-center gap-1" aria-label="4 out of 4 quality circles">
+                  <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+                </span>
+              </div>
+
+              <div class="mt-3 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <span class="w-3.5 h-3.5 rounded-full bg-light-surface-container-highest ring-1 ring-offset-2 ring-light-primary border border-light-outline-variant" title="Bone White"></span>
+                  <span class="w-3.5 h-3.5 rounded-full bg-light-primary" title="Matte Obsidian"></span>
+                </div>
+                <span class="font-label text-label-md text-light-on-surface-variant">XS – XXL</span>
+              </div>
+            </div>
+
+            <button type="button" data-name="3YI Core Drop-Shoulder Tee" data-price="78" data-color="Bone White" data-img="../../images/tee_bone_core.jpg" class="quick-add-btn mt-4 w-full border border-light-primary bg-light-surface-container-lowest text-light-on-surface py-3 font-headline text-label-lg uppercase tracking-widest hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              Quick Add — L
+            </button>
+          </article>
+
+          <!-- Product 3 -->
+          <article data-category="best tees" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-card group flex flex-col justify-between bg-light-surface">
+            <div>
+              <div class="relative aspect-[3/4] w-full bg-light-surface-container-low overflow-hidden mb-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB76AoJt0lGe8B37f-xnnBj_OiByWNlo97JiEFoXhviSUyFpzr6rZZG0JR-PALWue7hFvnY-XyDSn9CrC1IXHt5ysln833oqeqTBmdzWq2eFAAENFQEWji41bAOU2WnmCStoljQA-5JysY0lTUG1JL-MMZnslq9pfvWw-FDTqWj-IVBR3KxuosKWc6AauEEUEd3sh_6o6_52zzgpWhdQFG1_WvT4S5_n2n7VjffoZLG7btZavJ70w" alt="02 Vintage Wash Architectural Tee in Charcoal Ash" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-[1.03]" data-stitch-original-src="c9d4a8df26e20c9f===../../images/tee_ash_washed.jpg">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="absolute top-3 left-3 inline-flex items-center px-2.5 py-1 bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface uppercase">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">BEST SELLER</span>
+                </span>
+                <button type="button" aria-label="Add 02 Vintage Wash Architectural Tee to wishlist" class="wishlist-toggle absolute top-3 right-3 w-9 h-9 bg-light-surface-container-lowest/90 border border-light-outline-variant inline-flex items-center justify-center text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]">favorite</span>
+                </button>
+              </div>
+
+              <div class="flex items-baseline justify-between gap-3">
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">02 Vintage Wash Tee</h3>
+                <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">$90.00</span>
+              </div>
+              <div class="mt-1 flex items-center justify-between gap-2">
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Charcoal Ash · 340 GSM</p>
+                <span class="inline-flex items-center gap-1" aria-label="4 out of 4 quality circles">
+                  <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+                </span>
+              </div>
+
+              <div class="mt-3 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <span class="w-3.5 h-3.5 rounded-full bg-light-secondary ring-1 ring-offset-2 ring-light-primary" title="Charcoal Ash"></span>
+                  <span class="w-3.5 h-3.5 rounded-full bg-light-primary" title="Matte Obsidian"></span>
+                </div>
+                <span class="font-label text-label-md text-light-on-surface-variant">XS – XXL</span>
+              </div>
+            </div>
+
+            <button type="button" data-name="02 Vintage Wash Tee" data-price="90" data-color="Charcoal Ash" data-img="../../images/tee_ash_washed.jpg" class="quick-add-btn mt-4 w-full border border-light-primary bg-light-surface-container-lowest text-light-on-surface py-3 font-headline text-label-lg uppercase tracking-widest hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              Quick Add — L
+            </button>
+          </article>
+
+          <!-- Product 4 -->
+          <article data-category="new tees" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-card group flex flex-col justify-between bg-light-surface">
+            <div>
+              <div class="relative aspect-[3/4] w-full bg-light-surface-container-low overflow-hidden mb-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBwncddiqoqZ8yXaRGPrufqU51woeV6lntmj2XFNn7fureNqQQtNAldGod9CfHgaHzrIbF2R8BzV8kmAoQJEQDeBnhf8_idda7PHhJ6ZriMHbrafb5C0I80Bj5G0cc0oaCKHhiNnKfbjS35q9ZHOj0XFU37hUxKttS-DYbnLVBid8Cj4c9f0LdfEkFZhMvRggt2WRtEDfd4uoqNma703qYTb3qQo4je550hNOBp4mItgmJ6TU2PMBxD" alt="03 Minimalist Mock-Neck Tee in Heather Stone" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-[1.03]" data-stitch-original-src="4af9f2bd7c9d9201===../../images/tee_slate_heavy.jpg">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="absolute top-3 left-3 inline-flex items-center px-2.5 py-1 bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface uppercase">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">NEW DROP</span>
+                </span>
+                <button type="button" aria-label="Add 03 Minimalist Mock-Neck Tee to wishlist" class="wishlist-toggle absolute top-3 right-3 w-9 h-9 bg-light-surface-container-lowest/90 border border-light-outline-variant inline-flex items-center justify-center text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]">favorite</span>
+                </button>
+              </div>
+
+              <div class="flex items-center justify-between gap-3">
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">03 Mock-Neck Tee</h3>
+                <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">$82.00</span>
+              </div>
+              <div class="mt-1 flex items-center justify-between gap-2">
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Heather Stone · 310 GSM</p>
+                <span class="inline-flex items-center gap-1" aria-label="4 out of 4 quality circles">
+                  <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+                </span>
+              </div>
+
+              <div class="mt-3 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <span class="w-3.5 h-3.5 rounded-full bg-light-surface-dim ring-1 ring-offset-2 ring-light-primary border border-light-outline-variant" title="Heather Stone"></span>
+                  <span class="w-3.5 h-3.5 rounded-full bg-light-primary" title="Matte Obsidian"></span>
+                </div>
+                <span class="font-label text-label-md text-light-on-surface-variant">XS – XXL</span>
+              </div>
+            </div>
+
+            <button type="button" data-name="03 Mock-Neck Essential Tee" data-price="82" data-color="Heather Stone" data-img="../../images/tee_slate_heavy.jpg" class="quick-add-btn mt-4 w-full border border-light-primary bg-light-surface-container-lowest text-light-on-surface py-3 font-headline text-label-lg uppercase tracking-widest hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              Quick Add — L
+            </button>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3. BEST SELLERS Editorial Spotlight -->
+      <section id="best-sellers" class="bg-light-surface-container-low border-y border-light-outline-variant py-16 lg:py-24 px-5 sm:px-8 lg:px-12">
+        <div class="max-w-[1440px] mx-auto">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+            <div class="flex flex-col gap-2">
+              <span class="font-label text-label-md uppercase text-light-on-surface-variant tracking-widest" data-design-text-token="label-md">02 // MOST REQUESTED</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase text-light-on-surface" data-design-text-token="headline-lg">Best Sellers</h2>
+            </div>
+            <a href="#new-collection" class="font-headline text-label-lg uppercase text-light-on-surface underline underline-offset-4 hover:text-light-on-surface-variant">
+              View All Essentials
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8 items-stretch">
+            <!-- Featured Large Best Seller -->
+            <div class="lg:col-span-2 bg-light-surface-container-lowest border border-light-outline-variant grid grid-cols-1 md:grid-cols-2">
+              <div class="aspect-[3/4] md:aspect-auto bg-light-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSxps7jXq9LwVrjYSvfAap4MX_LRZ-mxmgnNtZhCzRxNnsO_mPnxTHklsolIDRDzYe2mXSL20mBwER-VBKuga7EMWhzg7o708ddJBT49rWj-2-jVoxWcj2H9yL9kNRZcHLnY4yAgBbopzGz223Mf4fzhvheitXRStbttILMhEj_vKjsR9Qv98Qhe5NFdj4RQs08xRmDsjo6XSGivjRchkokG-enULnCV7fVKfkTjqYGNNTdkyhEc0Kkw" alt="7 RANE Signature Heavyweight Box Tee" class="w-full h-full object-cover" data-stitch-original-src="920c6f1ee994204b===../../images/tee_obsidian_box.jpg">
+              </div>
+              <div class="p-8 lg:p-10 flex flex-col justify-between gap-6">
+                <div class="flex flex-col gap-4">
+                  <div class="flex items-center justify-between">
+                    <span class="font-label text-label-md uppercase text-light-on-surface-variant">SIGNATURE PIECE</span>
+                    <span class="inline-flex items-center gap-1" aria-label="4 out of 4 quality circles">
+                      <span class="w-2 h-2 rounded-full bg-light-primary"></span>
+                      <span class="w-2 h-2 rounded-full bg-light-primary"></span>
+                      <span class="w-2 h-2 rounded-full bg-light-primary"></span>
+                      <span class="w-2 h-2 rounded-full bg-light-primary"></span>
+                    </span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-light-on-surface">01 Heavyweight Box Tee — 320 GSM</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Our foundational silhouette. Custom-milled 100% combed cotton with a dense 1-inch ribbed collar and dropped shoulder seam engineered to hold its structure wash after wash.
+                  </p>
+                  <div class="pt-2 border-t border-light-outline-variant flex items-center justify-between">
+                    <span class="font-label text-label-md text-light-on-surface-variant">SIZES: XS / S / M / L / XL / XXL</span>
+                    <span class="font-label text-title-lg text-light-on-surface tabular-nums">$85.00</span>
+                  </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3">
+                  <button type="button" data-name="01 Heavyweight Box Tee" data-price="85" data-color="Matte Obsidian" data-img="../../images/tee_obsidian_box.jpg" class="quick-add-btn flex-1 bg-light-primary text-light-on-primary py-4 px-6 font-headline text-label-lg uppercase tracking-widest hover:bg-light-primary-container transition-colors duration-state-change">
+                    Add to Cart
+                  </button>
+                  <button type="button" data-name="01 Heavyweight Box Tee" data-price="85" data-color="Matte Obsidian" data-img="../../images/tee_obsidian_box.jpg" class="buy-now-btn flex-1 border border-light-primary bg-light-surface-container-lowest text-light-on-surface py-4 px-6 font-headline text-label-lg uppercase tracking-widest hover:bg-light-surface-container transition-colors duration-state-change">
+                    Buy Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Secondary Best Seller Card -->
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between">
+              <div class="aspect-[4/3] bg-light-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAkLi2EEWBvFqHeVgFCd8UexeHsB96gSdI1t0-p7xWexr6l1pcFKwp3O-M5QeB1Zoa9bsKU-XHksmO4D3UmMyFHIMYxbYGuE9RYA_8SKS0EJdcEqsNNEFuljTBjaJA-qmTm8m92tXhBKnTDucxdtVsEeKqXiJxLiNXo57sYwRvc4mi58CsxBWqPNWPxWB0U5ZY5wkaikjh7GWIjNuAdfCNcGoVbC6l6a-9WiE8sANey26S-iUM" alt="3YI Core Drop-Shoulder Tee" class="w-full h-full object-cover" data-stitch-original-src="3a9612965325749f===../../images/tee_bone_core.jpg">
+              </div>
+              <div class="p-6 flex flex-col gap-4 flex-1 justify-between">
+                <div>
+                  <div class="flex items-center justify-between gap-2 mb-1">
+                    <h3 class="font-headline text-title-lg text-light-on-surface">3YI Core Tee</h3>
+                    <span class="font-label text-label-md text-light-on-surface tabular-nums">$78.00</span>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Bone White · 300 GSM Combed Jersey</p>
+                </div>
+                <button type="button" data-name="3YI Core Drop-Shoulder Tee" data-price="78" data-color="Bone White" data-img="../../images/tee_bone_core.jpg" class="quick-add-btn w-full bg-light-primary text-light-on-primary py-3.5 font-headline text-label-lg uppercase tracking-widest hover:bg-light-primary-container transition-colors duration-state-change">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. BRAND STORY Section -->
+      <section id="brand-story" class="py-16 lg:py-24 px-5 sm:px-8 lg:px-12 max-w-[1440px] mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+          <div class="lg:col-span-6 aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAez03i5G8Dn0BymjYSqoIAKCFymw6aP1--LSM4xa07nhPQkI2Cagi7sfj4bcMv4a7obUOxflGv6BJTabPTAE8walY5SXmehOaMfk2BQkZPH-3GxTrNAdu0vzCC58U6w83KpvDSs1_BRXnCncAifyXpjK4Sp6xNuf0HquZHQ9zMGWR3AdeHib472acyMlboew63-7uIhWWdfBe4hvYopZF4crwwhFHo2XebgyfDLPgQkRdN_px6" alt="Close-up of 7 RANE 320 GSM combed cotton and double-needle seam construction" class="w-full h-full object-cover" data-stitch-original-src="7cd35d5dab2bbb27===../../images/story_atelier.jpg">
+          </div>
+          <div class="lg:col-span-6 flex flex-col gap-6">
+            <span class="font-label text-label-md uppercase text-light-on-surface-variant tracking-widest" data-design-text-token="label-md">03 // BRAND PHILOSOPHY</span>
+            <h2 class="font-display text-display-lg-mobile lg:text-display-lg uppercase text-light-on-surface text-balance" data-design-text-token="display-lg">
+              Quality over quantity.<br>Comfort before profit.
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              7 RANE was founded on a simple conviction: everyday essentials should carry the weight, poise, and permanence of luxury tailoring. We reject disposable seasonal trends in favor of timeless silhouettes, dense custom-knitted fabrics, and accessible craftsmanship.
+            </p>
+            <div class="grid grid-cols-2 gap-6 pt-4 border-t border-light-outline-variant">
+              <div>
+                <p class="font-headline text-title-lg text-light-on-surface tabular-nums">320 GSM</p>
+                <p class="font-body text-body-md text-light-on-surface-variant">Heavyweight combed cotton</p>
+              </div>
+              <div>
+                <p class="font-headline text-title-lg text-light-on-surface">3YI</p>
+                <p class="font-body text-body-md text-light-on-surface-variant">Your Year. Your Identity.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. QUALITY & COMFORT — The Four-Circle Identity System -->
+      <section id="quality-identity" class="bg-dark-surface text-dark-on-surface py-16 lg:py-24 px-5 sm:px-8 lg:px-12">
+        <div class="max-w-[1440px] mx-auto">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 border-b border-dark-outline-variant pb-10 mb-12">
+            <div class="flex flex-col gap-4 max-w-2xl">
+              <div class="flex items-center gap-3" aria-label="7 RANE Four-Circle Quality Symbol">
+                <span class="w-3 h-3 rounded-full bg-dark-on-surface"></span>
+                <span class="w-3 h-3 rounded-full bg-dark-on-surface"></span>
+                <span class="w-3 h-3 rounded-full bg-dark-on-surface"></span>
+                <span class="w-3 h-3 rounded-full bg-dark-on-surface"></span>
+              </div>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+                The Four-Circle Quality Standard
+              </h2>
+              <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Stamped into every neck label, woven hangtag, and garment box—our four-circle mark certifies four non-negotiable benchmarks before a piece leaves our atelier.
+              </p>
+            </div>
+            <span class="font-label text-label-md uppercase tracking-widest text-dark-on-surface-variant">CERTIFIED // 7 RANE ATELIER</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <article class="bg-dark-surface-container-low border border-dark-outline-variant p-6 flex flex-col justify-between gap-6">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-dark-on-surface-variant">PILLAR I</span>
+                <span class="inline-flex items-center gap-1">
+                  <span class="w-2 h-2 rounded-full bg-dark-on-surface"></span>
+                  <span class="w-2 h-2 rounded-full border border-dark-outline"></span>
+                  <span class="w-2 h-2 rounded-full border border-dark-outline"></span>
+                  <span class="w-2 h-2 rounded-full border border-dark-outline"></span>
+                </span>
+              </div>
+              <div>
+                <h3 class="font-headline text-title-lg text-dark-on-surface mb-2">Fabric Density</h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant">300–340 GSM long-staple combed cotton milled for structure without stiffness.</p>
+              </div>
+            </article>
+
+            <article class="bg-dark-surface-container-low border border-dark-outline-variant p-6 flex flex-col justify-between gap-6">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-dark-on-surface-variant">PILLAR II</span>
+                <span class="inline-flex items-center gap-1">
+                  <span class="w-2 h-2 rounded-full bg-dark-on-surface"></span>
+                  <span class="w-2 h-2 rounded-full bg-dark-on-surface"></span>
+                  <span class="w-2 h-2 rounded-full border border-dark-outline"></span>
+                  <span class="w-2 h-2 rounded-full border border-dark-outline"></span>
+                </span>
+              </div>
+              <div>
+                <h3 class="font-headline text-title-lg text-dark-on-surface mb-2">Architectural Drape</h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant">Dropped shoulders and calibrated boxy proportions tested across XS to XXL.</p>
+              </div>
+            </article>
+
+            <article class="bg-dark-surface-container-low border border-dark-outline-variant p-6 flex flex-col justify-between gap-6">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-dark-on-surface-variant">PILLAR III</span>
+                <span class="inline-flex items-center gap-1">
+                  <span class="w-2 h-2 rounded-full bg-dark-on-surface"></span>
+                  <span class="w-2 h-2 rounded-full bg-dark-on-surface"></span>
+                  <span class="w-2 h-2 rounded-full bg-dark-on-surface"></span>
+                  <span class="w-2 h-2 rounded-full border border-dark-outline"></span>
+                </span>
+              </div>
+              <div>
+                <h3 class="font-headline text-title-lg text-dark-on-surface mb-2">Seam Durability</h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant">Double-needle coverstitching and reinforced 1-inch collar ribbing that never sags.</p>
+              </div>
+            </article>
+
+            <article class="bg-dark-surface-container-low border border-dark-outline-variant p-6 flex flex-col justify-between gap-6">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-dark-on-surface-variant">PILLAR IV</span>
+                <span class="inline-flex items-center gap-1">
+                  <span class="w-2 h-2 rounded-full bg-dark-on-surface"></span>
+                  <span class="w-2 h-2 rounded-full bg-dark-on-surface"></span>
+                  <span class="w-2 h-2 rounded-full bg-dark-on-surface"></span>
+                  <span class="w-2 h-2 rounded-full bg-dark-on-surface"></span>
+                </span>
+              </div>
+              <div>
+                <h3 class="font-headline text-title-lg text-dark-on-surface mb-2">Everyday Comfort</h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant">Enzyme pre-washed for a breathable, lived-in handfeel from the first wear.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. INSTAGRAM SOCIAL MEDIA Section -->
+      <section class="py-16 lg:py-24 px-5 sm:px-8 lg:px-12 max-w-[1440px] mx-auto">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-md uppercase text-light-on-surface-variant tracking-widest">04 // COMMUNITY</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase text-light-on-surface">@7RANE.OFFICIAL</h2>
+          </div>
+          <a href="#footer" class="font-headline text-label-lg uppercase text-light-on-surface underline underline-offset-4 hover:text-light-on-surface-variant">
+            Follow on Instagram
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6">
+          <a href="#new-collection" class="group aspect-square bg-light-surface-container-low overflow-hidden block">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDS55Th-oIc__NqkiS7cA1sOzzG_qgZBzrfl_i2IM6LhHD-r7j_IecIV_DW03-UnTbAeZoWqKQ-Rtdu4EYfo4SKum3GpurMcawzCefCwqd6tmHGsDhB1i-HJBEkm3gd2WyeG8WNDwWPZ36R-wXENbn7R04l8Sa0oK8X1Y6R7GoVU-lt9469eZDndssOozgzbwkDzFPc8QImnohfSIf1-XWjzp91Sf5wsRFTHLAI5tWPWFc" alt="7 RANE street style lookbook in matte black tee" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-[1.04]" data-stitch-original-src="c861f6db25906481===../../images/ig_look_1.jpg">
+          </a>
+          <a href="#new-collection" class="group aspect-square bg-light-surface-container-low overflow-hidden block">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMN95yFSWtSgRL1GYG1Lk-DmB0RZMubJ32YwD9fzE7OFpeGw7JSAAwDnAzkIaMNWNi-SF6LTDBeFZ6h9NsDUVElNQpqMXELd5fzAY8XpLr7YKvi7UgSiCqpsuPP9TePhpN4p43xzxJSQ4QgUQtdFIOKzX4Zny4pz33oc3MfNPB7xrMohQY79ITbTa2zjow7u0hK8dSSTlD0Oid1rVw2URy4lbjIRXnYvKInw6TivRkMQ" alt="7 RANE folded monochrome heavyweight t-shirts" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-[1.04]" data-stitch-original-src="a8a08de75271e9bd===../../images/ig_look_2.jpg">
+          </a>
+          <a href="#new-collection" class="group aspect-square bg-light-surface-container-low overflow-hidden block">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHgf1qOuMRgl4V5EYYw7brWleUd40ONYdY6o7cZrLiCjcQH0TnLNIGz8jaKigNdvgc-ZC9pJqJb2YfNGVSoczCTgcn78oqV4kYE6R_-FPXoXndgekLNf08ukdo9SzLtQBC_FYMr-Ml8rtLyBvzPBhrTv3opcQiCc_Bl3PrmEIVMpLL2SC8rFot6-6FO_0zGECfmVBw4-Y8jP9IpQYG0jvBaC1F0-mPy5Ua_FwjDZdTuZM" alt="7 RANE bone white boxy t-shirt in sunlight" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-[1.04]" data-stitch-original-src="446c13a410e10b69===../../images/ig_look_3.jpg">
+          </a>
+          <a href="#new-collection" class="group aspect-square bg-light-surface-container-low overflow-hidden block">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDWH5J8dZlM06IsPSrkhIZBj_GgKKh09r_gsxwGz3R2M-qcrBtMtx0I1KEWRt7X-NAbvmsQEnT6AJnCG1U5qAPoGQmar8ak-AV9iZp8jizLav7XXBsIvIl4JZVxrYRd5iZM05qMJZfCp2wmbmZlZQDWF5PIyVqCDwVwbQLC3WQdmtwWiKsD2UYBivZ7HPDPpK_Uc0Z-vlo7XBwbmVJcioiuaRcCgQE88iM7SInYCRNNTAs" alt="7 RANE charcoal ribbed collar detail" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-[1.04]" data-stitch-original-src="078e0c33bc4955b7===../../images/ig_look_4.jpg">
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 7. Professional Footer -->
+    <footer id="footer" class="bg-dark-surface text-dark-on-surface border-t border-dark-outline-variant">
+      <div class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-dark-outline-variant">
+          <!-- Brand Column -->
+          <div class="lg:col-span-4 flex flex-col gap-4">
+            <div class="flex items-center gap-3">
+              <span class="font-display text-headline-md uppercase text-dark-on-surface">7 RANE</span>
+              <span class="inline-flex items-center gap-1" aria-hidden="true">
+                <span class="w-1.5 h-1.5 rounded-full bg-dark-on-surface"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-dark-on-surface"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-dark-on-surface"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-dark-on-surface"></span>
+              </span>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant max-w-sm">
+              YOUR YEAR. YOUR IDENTITY. (3YI). Minimalist luxury streetwear crafted for individuality, durability, and everyday comfort.
+            </p>
+            <div class="pt-2">
+              <a href="#footer" class="inline-flex items-center gap-2 border border-dark-outline px-4 py-2.5 font-label text-label-md uppercase text-dark-on-surface hover:bg-dark-surface-container-high transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chat</span>
+                <span>WhatsApp Support</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Shop Links -->
+          <div class="lg:col-span-2 flex flex-col gap-3">
+            <h3 class="font-headline text-label-lg uppercase text-dark-on-surface mb-1">Shop</h3>
+            <a href="#new-collection" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">New Arrivals</a>
+            <a href="#best-sellers" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">Best Sellers</a>
+            <a href="#new-collection" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">T-Shirts</a>
+            <a href="#quality-identity" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">Size Guide</a>
+          </div>
+
+          <!-- Client Care -->
+          <div class="lg:col-span-2 flex flex-col gap-3">
+            <h3 class="font-headline text-label-lg uppercase text-dark-on-surface mb-1">Client Care</h3>
+            <a href="#footer" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">Order Tracking</a>
+            <a href="#footer" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">Returns &amp; Exchanges</a>
+            <a href="#footer" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">FAQ</a>
+            <a href="#footer" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">Privacy Policy</a>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="lg:col-span-4 flex flex-col gap-4">
+            <h3 class="font-headline text-label-lg uppercase text-dark-on-surface">Early Access</h3>
+            <p class="font-body text-body-md text-dark-on-surface-variant text-balance">Join the 3YI list for private drops and restocks.</p>
+            <form class="flex gap-0" onsubmit="event.preventDefault(); this.querySelector(&#39;button&#39;).textContent=&#39;JOINED&#39;;">
+              <input type="email" required placeholder="Enter your email" aria-label="Email address for early access" class="flex-1 bg-dark-surface-container-low border border-dark-outline-variant px-4 py-3 font-body text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:border-dark-on-surface focus:ring-0">
+              <button type="submit" class="bg-light-surface-container-lowest text-light-on-surface px-6 py-3 font-headline text-label-lg uppercase tracking-widest hover:bg-light-surface-container transition-colors duration-state-change">
+                Join
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p class="font-label text-label-md text-dark-on-surface-variant">© 2026 7 RANE. ALL RIGHTS RESERVED.</p>
+          <p class="font-label text-label-md text-dark-on-surface-variant">3YI // COD &amp; SECURE CARD CHECKOUT</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Slide-Over Shopping Cart Drawer -->
+  <div id="cart-drawer" class="hidden fixed inset-0 z-50 flex justify-end" role="dialog" aria-modal="true" aria-label="Shopping Bag">
+    <div id="cart-backdrop" class="fixed inset-0 bg-dark-surface-container-lowest/70"></div>
+    <div class="relative z-10 w-full max-w-md bg-light-surface-container-lowest text-light-on-surface border-l border-light-outline-variant flex flex-col justify-between min-h-screen">
+      <div class="p-6 border-b border-light-outline-variant flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <h2 class="font-headline text-title-lg uppercase">Your Bag</h2>
+          <span id="drawer-item-count" class="font-label text-label-md text-light-on-surface-variant tabular-nums">(2)</span>
+        </div>
+        <button id="cart-close-btn" type="button" aria-label="Close bag" class="w-9 h-9 inline-flex items-center justify-center hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+
+      <div id="cart-items-list" class="flex-1 overflow-y-auto p-6 flex flex-col gap-6">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="p-6 border-t border-light-outline-variant bg-light-surface-container-low flex flex-col gap-4">
+        <div class="flex items-center justify-between">
+          <span class="font-body text-body-md text-light-on-surface-variant">Subtotal (COD &amp; Card available)</span>
+          <span id="cart-subtotal" class="font-label text-title-lg text-light-on-surface tabular-nums">$163.00</span>
+        </div>
+        <button id="checkout-btn" type="button" class="w-full bg-light-primary text-light-on-primary py-4 font-headline text-label-lg uppercase tracking-widest hover:bg-light-primary-container transition-colors duration-state-change">
+          Proceed to Checkout
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="920c6f1ee994204b===../../images/tee_obsidian_box.jpg|||3a9612965325749f===../../images/tee_bone_core.jpg">
+    (function () {
+      var cart = [
+        { name: '01 Heavyweight Box Tee', price: 85, color: 'Matte Obsidian', size: 'L', qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDSxps7jXq9LwVrjYSvfAap4MX_LRZ-mxmgnNtZhCzRxNnsO_mPnxTHklsolIDRDzYe2mXSL20mBwER-VBKuga7EMWhzg7o708ddJBT49rWj-2-jVoxWcj2H9yL9kNRZcHLnY4yAgBbopzGz223Mf4fzhvheitXRStbttILMhEj_vKjsR9Qv98Qhe5NFdj4RQs08xRmDsjo6XSGivjRchkokG-enULnCV7fVKfkTjqYGNNTdkyhEc0Kkw' },
+        { name: '3YI Core Drop-Shoulder Tee', price: 78, color: 'Bone White', size: 'M', qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAkLi2EEWBvFqHeVgFCd8UexeHsB96gSdI1t0-p7xWexr6l1pcFKwp3O-M5QeB1Zoa9bsKU-XHksmO4D3UmMyFHIMYxbYGuE9RYA_8SKS0EJdcEqsNNEFuljTBjaJA-qmTm8m92tXhBKnTDucxdtVsEeKqXiJxLiNXo57sYwRvc4mi58CsxBWqPNWPxWB0U5ZY5wkaikjh7GWIjNuAdfCNcGoVbC6l6a-9WiE8sANey26S-iUM' }
+      ];
+
+      var cartDrawer = document.getElementById('cart-drawer');
+      var cartItemsList = document.getElementById('cart-items-list');
+      var cartCountBadge = document.getElementById('cart-count-badge');
+      var drawerItemCount = document.getElementById('drawer-item-count');
+      var cartSubtotal = document.getElementById('cart-subtotal');
+
+      function renderCart() {
+        var totalQty = 0;
+        var totalAmount = 0;
+        cartItemsList.innerHTML = '';
+
+        cart.forEach(function (item, idx) {
+          totalQty += item.qty;
+          totalAmount += item.price * item.qty;
+          var row = document.createElement('div');
+          row.className = 'flex gap-4 pb-6 border-b border-light-outline-variant';
+          row.innerHTML =
+            '<img src="' + item.img + '" alt="' + item.name + '" class="w-20 h-24 object-cover bg-light-surface-container-low">' +
+            '<div class="flex-1 flex flex-col justify-between">' +
+              '<div>' +
+                '<div class="flex items-baseline justify-between gap-2">' +
+                  '<h3 class="font-headline text-title-md text-light-on-surface">' + item.name + '</h3>' +
+                  '<span class="font-label text-label-md tabular-nums">$' + (item.price * item.qty).toFixed(2) + '</span>' +
+                '</div>' +
+                '<p class="font-body text-body-md text-light-on-surface-variant">' + item.color + ' · Size ' + item.size + '</p>' +
+              '</div>' +
+              '<div class="flex items-center justify-between pt-2">' +
+                '<span class="font-label text-label-md text-light-on-surface-variant tabular-nums">QTY: ' + item.qty + '</span>' +
+                '<button type="button" data-remove="' + idx + '" class="font-label text-label-md underline text-light-on-surface-variant hover:text-light-on-surface">Remove</button>' +
+              '</div>' +
+            '</div>';
+          cartItemsList.appendChild(row);
+        });
+
+        cartCountBadge.querySelector('span').textContent = String(totalQty);
+        drawerItemCount.textContent = '(' + totalQty + ')';
+        cartSubtotal.textContent = '$' + totalAmount.toFixed(2);
+
+        cartItemsList.querySelectorAll('[data-remove]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var i = parseInt(btn.getAttribute('data-remove'), 10);
+            cart.splice(i, 1);
+            renderCart();
+          });
+        });
+      }
+
+      document.getElementById('cart-toggle-btn').addEventListener('click', function () {
+        cartDrawer.classList.remove('hidden');
+      });
+      document.getElementById('cart-close-btn').addEventListener('click', function () {
+        cartDrawer.classList.add('hidden');
+      });
+      document.getElementById('cart-backdrop').addEventListener('click', function () {
+        cartDrawer.classList.add('hidden');
+      });
+
+      document.querySelectorAll('.quick-add-btn, .buy-now-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var name = btn.getAttribute('data-name');
+          var price = parseFloat(btn.getAttribute('data-price'));
+          var color = btn.getAttribute('data-color');
+          var img = btn.getAttribute('data-img');
+          var existing = cart.find(function (c) { return c.name === name; });
+          if (existing) {
+            existing.qty += 1;
+          } else {
+            cart.push({ name: name, price: price, color: color, size: 'L', qty: 1, img: img });
+          }
+          renderCart();
+          cartDrawer.classList.remove('hidden');
+        });
+      });
+
+      // Category filter tabs
+      document.querySelectorAll('.filter-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var filter = tab.getAttribute('data-filter');
+          document.querySelectorAll('.filter-tab').forEach(function (t) {
+            t.classList.remove('bg-light-primary', 'text-light-on-primary');
+            t.classList.add('bg-light-surface-container-low', 'text-light-on-surface');
+          });
+          tab.classList.remove('bg-light-surface-container-low', 'text-light-on-surface');
+          tab.classList.add('bg-light-primary', 'text-light-on-primary');
+
+          document.querySelectorAll('.product-card').forEach(function (card) {
+            var cats = card.getAttribute('data-category') || '';
+            if (filter === 'all' || cats.indexOf(filter) !== -1) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // Search toggle
+      var searchPanel = document.getElementById('search-bar-panel');
+      document.getElementById('search-toggle-btn').addEventListener('click', function () {
+        searchPanel.classList.toggle('hidden');
+      });
+      document.getElementById('search-close-btn').addEventListener('click', function () {
+        searchPanel.classList.add('hidden');
+      });
+
+      // Wishlist toggle
+      var wishCount = 0;
+      document.querySelectorAll('.wishlist-toggle').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var icon = btn.querySelector('.material-symbols-outlined');
+          var active = btn.getAttribute('data-wished') === 'true';
+          if (active) {
+            btn.setAttribute('data-wished', 'false');
+            icon.style.fontVariationSettings = "'FILL' 0";
+            wishCount = Math.max(0, wishCount - 1);
+          } else {
+            btn.setAttribute('data-wished', 'true');
+            icon.style.fontVariationSettings = "'FILL' 1";
+            wishCount += 1;
+          }
+          var dot = document.getElementById('wishlist-count');
+          if (wishCount > 0) dot.classList.remove('hidden');
+          else dot.classList.add('hidden');
+        });
+      });
+
+      renderCart();
+    })();
+  </script>
+
+
+</body></html>

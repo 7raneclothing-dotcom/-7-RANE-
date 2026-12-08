@@ -1,0 +1,8 @@
+{
+  "name": "7 RANE",
+  "description": "7 RANE — YOUR YEAR. YOUR IDENTITY. (3YI). Minimalist luxury heavyweight streetwear storefront featuring 300–340 GSM combed cotton essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
